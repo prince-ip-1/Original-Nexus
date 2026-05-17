@@ -1,0 +1,572 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alex Morgan",
+      "email": "alex@nexus.io",
+      "password": "bc78e58d55cde1346e68f8e5fe588dedf62fa457aa646a500a53347faff6ee24",
+      "role": "admin",
+      "createdAt": "2025-01-15T09:00:00Z"
+    },
+    {
+      "id": "u2",
+      "name": "Sophia Chen",
+      "email": "sophia@nexus.io",
+      "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+      "role": "member",
+      "createdAt": "2025-02-01T09:00:00Z"
+    },
+    {
+      "id": "u3",
+      "name": "Marcus Reid",
+      "email": "marcus@nexus.io",
+      "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+      "role": "member",
+      "createdAt": "2025-02-10T09:00:00Z"
+    },
+    {
+      "id": "ow-nZ5Gw9hQ",
+      "first_name": "p1",
+      "last_name": "t2",
+      "email": "p1@gmail.com",
+      "role": "admin",
+      "password": "Prince@3144",
+      "createdAt": "2026-05-10T13:52:59.804Z"
+    },
+    {
+      "id": "dJyNHEbTqmA",
+      "first_name": "p1",
+      "last_name": "t2",
+      "email": "p@gmail.com",
+      "role": "member",
+      "password": "Prince@3144",
+      "createdAt": "2026-05-12T17:36:51.441Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Design new landing page hero section",
+      "description": "Create a premium, conversion-optimized hero for the upcoming product launch.",
+      "status": "review",
+      "priority": "high",
+      "tags": [
+        "design",
+        "frontend"
+      ],
+      "assigneeId": "u2",
+      "projectId": "p1",
+      "dueDate": "2025-05-15",
+      "createdAt": "2025-05-01T10:00:00Z",
+      "updatedAt": "2026-05-14T18:59:04.207Z"
+    },
+    {
+      "id": "t2",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "API performance audit & optimization",
+      "description": "Profile all API endpoints and reduce p99 latency by 40%.",
+      "status": "todo",
+      "priority": "critical",
+      "tags": [
+        "backend",
+        "performance"
+      ],
+      "assigneeId": "u3",
+      "projectId": "p1",
+      "dueDate": "2025-05-20",
+      "createdAt": "2025-05-02T10:00:00Z",
+      "updatedAt": "2026-05-15T05:23:38.165Z"
+    },
+    {
+      "id": "t3",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Write Q2 investor report",
+      "description": "Compile all Q2 metrics into an executive summary for the board.",
+      "status": "testing",
+      "priority": "high",
+      "tags": [
+        "reporting",
+        "finance"
+      ],
+      "assigneeId": "u1",
+      "projectId": "p2",
+      "dueDate": "2025-05-10",
+      "createdAt": "2025-04-28T09:00:00Z",
+      "updatedAt": "2026-05-14T18:58:56.584Z"
+    },
+    {
+      "id": "t4",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Implement AI prompt caching layer",
+      "description": "Cache frequent AI prompts to reduce API costs by 30%.",
+      "status": "inprogress",
+      "priority": "medium",
+      "tags": [
+        "ai",
+        "backend"
+      ],
+      "assigneeId": "u3",
+      "projectId": "p1",
+      "dueDate": "2025-05-01",
+      "createdAt": "2025-04-20T11:00:00Z",
+      "updatedAt": "2026-05-14T17:21:03.361Z"
+    },
+    {
+      "id": "t5",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Set up automated email sequences",
+      "description": "Configure drip campaigns for onboarding new enterprise clients.",
+      "status": "done",
+      "priority": "medium",
+      "tags": [
+        "marketing",
+        "automation"
+      ],
+      "assigneeId": "u2",
+      "projectId": "p2",
+      "dueDate": "2025-05-25",
+      "createdAt": "2025-05-03T13:00:00Z",
+      "updatedAt": "2026-05-14T16:51:40.458Z"
+    },
+    {
+      "id": "t6",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Mobile responsive fixes for dashboard",
+      "description": "Fix layout breakpoints on tablet and mobile for all chart components.",
+      "status": "done",
+      "priority": "low",
+      "tags": [
+        "frontend",
+        "mobile"
+      ],
+      "assigneeId": "u2",
+      "projectId": "p1",
+      "dueDate": "2025-05-18",
+      "createdAt": "2025-05-04T10:00:00Z",
+      "updatedAt": "2026-05-14T16:51:46.491Z"
+    },
+    {
+      "id": "t7",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Client security penetration testing",
+      "description": "Commission external pen test for GDPR compliance audit.",
+      "status": "todo",
+      "priority": "critical",
+      "tags": [
+        "security",
+        "compliance"
+      ],
+      "assigneeId": null,
+      "projectId": "done",
+      "dueDate": "2025-06-01",
+      "createdAt": "2025-05-05T14:00:00Z",
+      "updatedAt": "2026-05-15T05:23:42.032Z"
+    },
+    {
+      "id": "t8",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Finalize component library docs",
+      "description": "Write Storybook stories for all new UI components.",
+      "status": "testing",
+      "priority": "low",
+      "tags": [
+        "docs",
+        "design"
+      ],
+      "assigneeId": "u1",
+      "projectId": "p1",
+      "dueDate": "2025-04-30",
+      "createdAt": "2025-04-22T09:00:00Z",
+      "updatedAt": "2026-05-14T18:58:58.353Z"
+    },
+    {
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "dasjbk",
+      "description": "kjnkasd",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-05-15T03:41:40.634Z",
+      "tags": [],
+      "assigneeId": "dJyNHEbTqmA",
+      "id": "TkFyTeUXSWs",
+      "createdAt": "2026-05-15T03:41:44.148Z",
+      "updatedAt": "2026-05-15T03:41:44.148Z"
+    },
+    {
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "dasjbk1",
+      "description": "kjnkasd",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-05-15T03:41:40.634Z",
+      "tags": [],
+      "assigneeId": "dJyNHEbTqmA",
+      "id": "jU843ZfSOrs",
+      "createdAt": "2026-05-15T03:46:56.811Z",
+      "updatedAt": "2026-05-15T03:46:56.811Z"
+    },
+    {
+      "uid": "dJyNHEbTqmA",
+      "title": "aqeas12345671234567890p[",
+      "description": "dasdasdasdasd",
+      "status": "testing",
+      "priority": "medium",
+      "dueDate": "2026-05-15T05:38:58.330Z",
+      "tags": [],
+      "assigneeId": "dJyNHEbTqmA",
+      "id": "A8oQLcfgbP4",
+      "createdAt": "2026-05-15T05:39:04.732Z",
+      "updatedAt": "2026-05-15T06:25:15.529Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "name": "Nexus Platform",
+      "description": "Core product development",
+      "color": "#C6A15B",
+      "status": "active",
+      "createdAt": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": "p2",
+      "name": "Growth & Marketing",
+      "description": "Revenue and pipeline initiatives",
+      "color": "#5E674D",
+      "status": "active",
+      "createdAt": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "p3",
+      "name": "Infrastructure",
+      "description": "DevOps, security, compliance",
+      "color": "#D4B87A",
+      "status": "active",
+      "createdAt": "2025-03-01T00:00:00Z"
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": "tm1",
+      "uid": "ow-nZ5Gw9hQ",
+      "name": "Alex Morgan",
+      "email": "alex@nexus.io",
+      "role": "admin",
+      "department": "Leadership",
+      "status": "online",
+      "joinedAt": "2025-01-15T00:00:00Z",
+      "tasksCount": 12
+    },
+    {
+      "id": "tm2",
+      "uid": "dJyNHEbTqmA",
+      "name": "Sophia Chen",
+      "email": "sophia@nexus.io",
+      "role": "member",
+      "department": "Design",
+      "status": "online",
+      "joinedAt": "2025-02-01T00:00:00Z",
+      "tasksCount": 18
+    },
+    {
+      "id": "tm3",
+      "uid": "ow-nZ5Gw9hQ",
+      "name": "Marcus Reid",
+      "email": "marcus@nexus.io",
+      "role": "member",
+      "department": "Engineering",
+      "status": "away",
+      "joinedAt": "2025-02-10T00:00:00Z",
+      "tasksCount": 24
+    },
+    {
+      "id": "tm4",
+      "uid": "dJyNHEbTqmA",
+      "name": "Priya Sharma",
+      "email": "priya@nexus.io",
+      "role": "member",
+      "department": "Marketing",
+      "status": "offline",
+      "joinedAt": "2025-03-05T00:00:00Z",
+      "tasksCount": 9
+    },
+    {
+      "id": "tm5",
+      "uid": "ow-nZ5Gw9hQ",
+      "name": "James Osei",
+      "email": "james@nexus.io",
+      "role": "viewer",
+      "department": "Finance",
+      "status": "online",
+      "joinedAt": "2025-03-20T00:00:00Z",
+      "tasksCount": 4
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "type": "mention",
+      "title": "Alex mentioned you",
+      "message": "@sophia great work on the hero design!",
+      "read": true,
+      "uid": "ow-nZ5Gw9hQ",
+      "createdAt": "2025-05-06T15:30:00Z"
+    },
+    {
+      "id": "n2",
+      "type": "task",
+      "title": "Task deadline approaching",
+      "message": "API audit is due in 2 days",
+      "read": true,
+      "uid": "ow-nZ5Gw9hQ",
+      "createdAt": "2025-05-06T10:00:00Z"
+    },
+    {
+      "id": "n3",
+      "type": "comment",
+      "title": "New comment on your task",
+      "message": "Marcus left a comment on Q2 Report",
+      "read": true,
+      "uid": "dJyNHEbTqmA",
+      "createdAt": "2025-05-05T16:00:00Z"
+    },
+    {
+      "id": "n4",
+      "type": "system",
+      "title": "System update deployed",
+      "message": "Nexus v2.4.1 is now live",
+      "read": true,
+      "uid": "dJyNHEbTqmA",
+      "createdAt": "2025-05-04T09:00:00Z"
+    },
+    {
+      "id": "n5",
+      "type": "alert",
+      "title": "Storage threshold reached",
+      "message": "You've used 80% of your AI quota",
+      "read": true,
+      "uid": "ow-nZ5Gw9hQ",
+      "createdAt": "2025-05-06T08:00:00Z"
+    },
+    {
+      "id": "n6",
+      "type": "task",
+      "title": "Task assigned to you",
+      "message": "Security pen testing assigned to you",
+      "read": true,
+      "uid": "dJyNHEbTqmA",
+      "createdAt": "2025-05-05T14:00:00Z"
+    }
+  ],
+  "analytics": [
+    {
+      "date": "2025-04-30",
+      "tasks": 8,
+      "completed": 5,
+      "revenue": 14200,
+      "aiUsage": 42,
+      "uid": "ow-nZ5Gw9hQ",
+      "id": "D960Sb-Y6Lo"
+    },
+    {
+      "date": "2025-05-01",
+      "tasks": 12,
+      "completed": 7,
+      "revenue": 18500,
+      "aiUsage": 67,
+      "uid": "ow-nZ5Gw9hQ",
+      "id": "K78JZG37Y68"
+    },
+    {
+      "date": "2025-05-02",
+      "tasks": 6,
+      "completed": 4,
+      "revenue": 12100,
+      "aiUsage": 31,
+      "uid": "ow-nZ5Gw9hQ",
+      "id": "wPBcxBlCJOc"
+    },
+    {
+      "date": "2025-05-03",
+      "tasks": 3,
+      "completed": 2,
+      "revenue": 6300,
+      "aiUsage": 18,
+      "uid": "ow-nZ5Gw9hQ",
+      "id": "ioW0JCLTtfo"
+    },
+    {
+      "date": "2025-05-04",
+      "tasks": 4,
+      "completed": 2,
+      "revenue": 9400,
+      "aiUsage": 24,
+      "uid": "ow-nZ5Gw9hQ",
+      "id": "14USc9RcUgQ"
+    },
+    {
+      "date": "2025-05-05",
+      "tasks": 14,
+      "completed": 10,
+      "revenue": 21700,
+      "aiUsage": 89,
+      "uid": "dJyNHEbTqmA",
+      "id": "3tg2mofkFBg"
+    },
+    {
+      "date": "2025-05-06",
+      "tasks": 11,
+      "completed": 8,
+      "revenue": 19500,
+      "aiUsage": 74,
+      "uid": "dJyNHEbTqmA",
+      "id": "0DZWb0DXX6s"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "pr1",
+      "uid": "dJyNHEbTqmA",
+      "title": "Executive summary writer",
+      "content": "You are a world-class business analyst. Write a concise, impactful executive summary for the following content. Use bullet points for key metrics, maintain a formal yet engaging tone, and end with 3 actionable recommendations:\n\n[CONTENT]",
+      "category": "writing",
+      "tags": [
+        "business",
+        "executive",
+        "summary"
+      ],
+      "favorite": true,
+      "useCount": 48,
+      "createdAt": "2025-04-01T10:00:00Z",
+      "updatedAt": "2026-05-16T12:07:45.840Z"
+    },
+    {
+      "id": "pr2",
+      "uid": "dJyNHEbTqmA",
+      "title": "React component generator",
+      "content": "Generate a production-ready React functional component with TypeScript for the following specification. Include:\n- Proper TypeScript interfaces for all props\n- Clean, well-commented code\n- Tailwind CSS styling\n- Accessibility attributes\n- Error states\n\nComponent spec: [SPEC]",
+      "category": "coding",
+      "tags": [
+        "react",
+        "typescript",
+        "component"
+      ],
+      "favorite": true,
+      "useCount": 133,
+      "createdAt": "2025-03-15T11:00:00Z",
+      "updatedAt": "2026-05-16T12:07:56.422Z"
+    },
+    {
+      "id": "pr3",
+      "uid": "dJyNHEbTqmA",
+      "title": "Market research analyzer",
+      "content": "Analyze the following market data and provide: 1) Key trends and patterns, 2) Competitive positioning insights, 3) Growth opportunities, 4) Risk factors to watch. Format the output as a structured report with clear headings.\n\nData: [DATA]",
+      "category": "analysis",
+      "tags": [
+        "market",
+        "research",
+        "insights"
+      ],
+      "favorite": false,
+      "useCount": 28,
+      "createdAt": "2025-04-10T09:00:00Z",
+      "updatedAt": "2025-04-20T15:00:00Z"
+    },
+    {
+      "id": "pr4",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Cold email copywriter",
+      "content": "Write a highly personalized cold email for B2B outreach. The email should: be under 150 words, have a compelling subject line, reference a specific pain point, include a clear and low-friction CTA. Target persona: [PERSONA]. Our solution: [SOLUTION]",
+      "category": "marketing",
+      "tags": [
+        "email",
+        "copywriting",
+        "b2b"
+      ],
+      "favorite": false,
+      "useCount": 70,
+      "createdAt": "2025-04-05T14:00:00Z",
+      "updatedAt": "2026-05-16T13:34:58.106Z"
+    },
+    {
+      "id": "pr5",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "UX critique assistant",
+      "content": "You are a senior UX designer with 15 years of experience. Review the following UI/UX description and provide: 1) Usability issues, 2) Accessibility concerns, 3) Information architecture feedback, 4) Specific improvement recommendations with rationale.\n\nDesign: [DESIGN]",
+      "category": "design",
+      "tags": [
+        "ux",
+        "design",
+        "critique"
+      ],
+      "favorite": true,
+      "useCount": 19,
+      "createdAt": "2025-04-20T10:00:00Z",
+      "updatedAt": "2026-05-16T10:36:14.667Z"
+    },
+    {
+      "id": "pr6",
+      "uid": "ow-nZ5Gw9hQ",
+      "title": "Literature review synthesizer",
+      "content": "Synthesize the following research papers into a coherent literature review. Identify: 1) Common themes and consensus, 2) Contradictions and debates, 3) Gaps in the current literature, 4) Methodological strengths and weaknesses. Sources: [SOURCES]",
+      "category": "research",
+      "tags": [
+        "academic",
+        "literature",
+        "synthesis"
+      ],
+      "favorite": false,
+      "useCount": 11,
+      "createdAt": "2025-05-01T16:00:00Z",
+      "updatedAt": "2025-05-04T12:00:00Z"
+    },
+    {
+      "title": "dasdasd",
+      "content": "asdasdasdasd",
+      "category": "other",
+      "tags": [],
+      "favorite": false,
+      "id": "uPifyvMQrWg",
+      "useCount": 0,
+      "createdAt": "2026-05-16T14:31:49.742Z",
+      "updatedAt": "2026-05-16T14:31:49.742Z"
+    },
+    {
+      "title": "sadsdassad",
+      "content": "asdasd",
+      "category": "other",
+      "tags": [],
+      "favorite": false,
+      "id": "m-nDD2M_JmM",
+      "useCount": 0,
+      "createdAt": "2026-05-16T14:38:52.315Z",
+      "updatedAt": "2026-05-16T14:38:52.315Z"
+    },
+    {
+      "title": "dasdasdasd",
+      "content": "asdkkvdjnfa lfsa",
+      "category": "other",
+      "tags": [],
+      "favorite": false,
+      "id": "4bZEHfJSD2A",
+      "uid": "ow-nZ5Gw9hQ",
+      "useCount": 0,
+      "createdAt": "2026-05-16T16:07:44.262Z",
+      "updatedAt": "2026-05-16T16:07:44.262Z"
+    },
+    {
+      "title": "dasda",
+      "content": "asdadadsd",
+      "category": "other",
+      "tags": [],
+      "favorite": false,
+      "id": "JBZbIG-xOG8",
+      "uid": "ow-nZ5Gw9hQ",
+      "useCount": 0,
+      "createdAt": "2026-05-16T16:08:01.554Z",
+      "updatedAt": "2026-05-16T16:08:01.554Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
